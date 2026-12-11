@@ -330,6 +330,75 @@
       "window_start": "2026-11-06",
       "window_end": "2026-11-12",
       "structural_note": "Alpaca paper does not credit cash dividends while the shadow uses dividend-adjusted (adj_close) returns, so paper is EXPECTED to lag the shadow by roughly the portfolio's dividend yield over time. A negative cumulative divergence of that order is expected dividend drag, not tracking error."
+    },
+    {
+      "week_ending": "2026-11-20",
+      "label": "voltarget",
+      "asset_class": "us_equity",
+      "paper_week_return": -0.01085157051372565,
+      "shadow_week_return": -0.022965904570159346,
+      "divergence_bps": 121.14334056433695,
+      "cumulative_divergence_bps": 204.36884346407004,
+      "verdict": "TRACKING",
+      "threshold_bps": 50.0,
+      "excluded_tail_days": [
+        "2026-11-20"
+      ],
+      "window_start": "2026-11-13",
+      "window_end": "2026-11-19",
+      "structural_note": "Alpaca paper does not credit cash dividends while the shadow uses dividend-adjusted (adj_close) returns, so paper is EXPECTED to lag the shadow by roughly the portfolio's dividend yield over time. A negative cumulative divergence of that order is expected dividend drag, not tracking error."
+    },
+    {
+      "week_ending": "2026-11-27",
+      "label": "voltarget",
+      "asset_class": "us_equity",
+      "paper_week_return": -0.01631513928406214,
+      "shadow_week_return": 0.0010318773283379823,
+      "divergence_bps": -173.47016612400122,
+      "cumulative_divergence_bps": 33.252420531371115,
+      "verdict": "TRACKING",
+      "threshold_bps": 50.0,
+      "excluded_tail_days": [
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "window_start": "2026-11-19",
+      "window_end": "2026-11-25",
+      "structural_note": "Alpaca paper does not credit cash dividends while the shadow uses dividend-adjusted (adj_close) returns, so paper is EXPECTED to lag the shadow by roughly the portfolio's dividend yield over time. A negative cumulative divergence of that order is expected dividend drag, not tracking error."
+    },
+    {
+      "week_ending": "2026-12-04",
+      "label": "voltarget",
+      "asset_class": "us_equity",
+      "paper_week_return": 0.006903367468660049,
+      "shadow_week_return": 0.004719716899193482,
+      "divergence_bps": 21.836505694665664,
+      "cumulative_divergence_bps": 76.05900472169137,
+      "verdict": "TRACKING",
+      "threshold_bps": 50.0,
+      "excluded_tail_days": [
+        "2026-12-04"
+      ],
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-03",
+      "structural_note": "Alpaca paper does not credit cash dividends while the shadow uses dividend-adjusted (adj_close) returns, so paper is EXPECTED to lag the shadow by roughly the portfolio's dividend yield over time. A negative cumulative divergence of that order is expected dividend drag, not tracking error."
+    },
+    {
+      "week_ending": "2026-12-11",
+      "label": "voltarget",
+      "asset_class": "us_equity",
+      "paper_week_return": -0.0049113559768826365,
+      "shadow_week_return": -0.01229995073718404,
+      "divergence_bps": 73.88594760301403,
+      "cumulative_divergence_bps": 177.750739058391,
+      "verdict": "TRACKING",
+      "threshold_bps": 50.0,
+      "excluded_tail_days": [
+        "2026-12-11"
+      ],
+      "window_start": "2026-12-04",
+      "window_end": "2026-12-10",
+      "structural_note": "Alpaca paper does not credit cash dividends while the shadow uses dividend-adjusted (adj_close) returns, so paper is EXPECTED to lag the shadow by roughly the portfolio's dividend yield over time. A negative cumulative divergence of that order is expected dividend drag, not tracking error."
     }
   ],
   "corrections": [],
